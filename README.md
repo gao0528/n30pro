@@ -1,5 +1,4 @@
-[README.md](https://github.com/user-attachments/files/36620527/README.md)
-# -n30pro# 磊科 N30 Pro OpenWrt 25.12.6 USB 网络共享构建项目
+# 磊科 N30 Pro OpenWrt 25.12.6 USB 网络共享构建项目
 
 本项目采用 **官方 OpenWrt v25.12.6**，目标配置 `mediatek/filogic`、`netis_nx30v2`，追加 USB GPIO23 VBUS、电源 xHCI/PHY DTS 配置，并加入 Android RNDIS/CDC、LuCI 中文界面。
 
